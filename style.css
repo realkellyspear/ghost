@@ -93,6 +93,8 @@ h2 { font-size: clamp(2rem, 4vw, 3rem); margin: 15px 0; }
 .text-link:hover { text-decoration: underline; }
 .docs-section { padding: 0 0 100px; }
 .docs-intro { color: var(--muted); margin-bottom: 32px; }
+.video-embed { max-width: 900px; aspect-ratio: 16 / 9; border: 1px solid var(--line); background: #000; margin-bottom: 12px; }
+.video-embed iframe { display: block; width: 100%; height: 100%; border: 0; }
 .readme { max-width: 900px; padding: clamp(20px, 4vw, 48px); background: var(--panel); border: 1px solid var(--line); overflow-wrap: anywhere; }
 .readme h1 { font-size: clamp(2rem, 5vw, 3.2rem); }
 .readme h2 { font-size: 1.8rem; margin-top: 2em; }
@@ -104,6 +106,12 @@ h2 { font-size: clamp(2rem, 4vw, 3rem); margin: 15px 0; }
 .readme code { font: .9em/1.6 "JetBrains Mono", monospace; color: var(--code); }
 .readme pre { padding: 18px; overflow-x: auto; background: #09090c; border: 1px solid var(--line); overflow-wrap: normal; }
 .readme blockquote { margin: 1.5em 0; padding: .2em 1em; border-left: 3px solid var(--purple); background: var(--quote-bg); }
+.readme-table-wrap { overflow-x: auto; margin: 1.5em 0; }
+.readme table { width: 100%; border-collapse: collapse; font-size: .92rem; }
+.readme th, .readme td { padding: 10px 12px; border: 1px solid var(--line); text-align: left; vertical-align: top; }
+.readme th { color: var(--ink); background: rgba(var(--glow), .08); font-weight: 700; }
+.readme td { color: #d3d3db; }
+.readme th[align="right"], .readme td[align="right"] { text-align: right; white-space: nowrap; }
 .site-footer { border-top: 1px solid var(--line); background: var(--bg); }
 .footer-inner { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 24px; padding-block: 35px; color: var(--muted); font-size: .85rem; }
 @media (max-width: 680px) {
