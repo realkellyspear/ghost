@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="GHostLSD v1.0.0 (GPU Hosted Live SEO Discovery): local-first search intent radar and editorial SEO desktop app and Python CLI. Zero paid APIs required.">
+  <title>GHostLSD v1.0.0 | GHost Lab</title>
+  <link rel="icon" href="https://wildemindpress.com/favicon_new.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=20261230-1">
+</head>
+<body class="theme-lsd">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="wrap nav" aria-label="Main navigation">
+      <a class="brand" href="index.html"><span>GHost</span> Lab <span class="brand-divider">/</span> Local AI Bunker</a>
+      <div class="nav-links">
+        <a class="nav-pcp" href="ghostpcp.html">GHostPCP</a>
+        <a class="nav-thc" href="ghostthc.html">GHostTHC</a>
+        <a class="nav-lsd" href="ghostlsd.html" aria-current="page">GHostLSD</a>
+        <a class="nav-reel" href="ghostreel.html">GHostREEL</a>
+        <a href="https://wildemindpress.com/">The Press ↗</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="product-hero">
+      <div class="product-copy">
+        <p class="kicker">// 03 &middot; GPU Hosted Live SEO Discovery</p>
+        <h1>GHost<span>LSD</span></h1>
+        <p class="lede">Put down the credit card. GHostLSD is a free, open-source, local-first search intent radar and editorial SEO desktop app plus Python CLI built for independent writers, Substack authors, and investigative journalists. Zero paid APIs, zero subscriptions, zero accounts.</p>
+        <div class="meta-strip">
+          <span class="meta-chip">v1.0.0 Latest</span>
+          <span class="meta-chip">Windows EXE + ZIP</span>
+          <span class="meta-chip">MIT License</span>
+          <span class="meta-chip">SQLite FTS5 + Local AI Triage</span>
+        </div>
+        <div class="button-row">
+          <a class="button" href="https://github.com/realkellyspear/GHostLSD/releases/download/v1.0.0/GHostLSD-v1.0.0-win64.zip" target="_blank" rel="noopener noreferrer">Download v1.0.0 ZIP ↗</a>
+          <a class="button button-outline" href="https://github.com/realkellyspear/GHostLSD/releases/download/v1.0.0/GHostLSD.exe" target="_blank" rel="noopener noreferrer">Standalone .EXE ↗</a>
+          <a class="button button-outline" href="https://github.com/realkellyspear/GHostLSD" target="_blank" rel="noopener noreferrer">View GitHub Repo ↗</a>
+        </div>
+      </div>
+      <div class="product-art-frame">
+        <img class="product-art" src="https://raw.githubusercontent.com/realkellyspear/GHostLSD/main/assets/ghostlsd_stacked_preview.png" alt="GHostLSD stacked logo">
+      </div>
+    </section>
+
+    <section class="docs-section" aria-label="GHostLSD overview and screenshots">
+      <p class="kicker">// live radar captures</p>
+      <h2>Screenshots</h2>
+      <div class="gallery-grid">
+        <figure>
+          <img src="https://raw.githubusercontent.com/realkellyspear/GHostLSD/main/assets/screenshot1.png" alt="GHostLSD live sweep for Local LLM" loading="lazy">
+          <figcaption>Live sweep for "Local LLM" — 1,432 hits saved, 165 duplicates merged.</figcaption>
+        </figure>
+        <figure>
+          <img src="https://raw.githubusercontent.com/realkellyspear/GHostLSD/main/assets/screenshot2.png" alt="GHostLSD investigative sweep for microplastics" loading="lazy">
+          <figcaption>Investigative sweep for "microplastics" — 1,346 hits across 6 live sources.</figcaption>
+        </figure>
+      </div>
+
+      <article class="readme">
+        <h2>How It Works Under the Hood</h2>
+        <p>Type a topic into the box, hit <strong>Snipe</strong>, and GHostLSD listens to six live public sources simultaneously with automatic A-through-Z expansion so you see the exact real-world questions people are typing right now:</p>
+        <ul>
+          <li>Google Suggest</li>
+          <li>YouTube Suggest</li>
+          <li>Bing Suggest (<code>mkt=en-US</code>)</li>
+          <li>Google Trends RSS</li>
+          <li>Wikipedia Pageviews</li>
+          <li>Hacker News Algolia (<code>story</code> and <code>ask_hn</code>)</li>
+        </ul>
+
+        <h2>Portable Local Storage &amp; Exports</h2>
+        <p>Every hit lands in a single portable WAL-mode SQLite database (<code>radar.db</code>) with external-content FTS5 full-text search (<code>porter unicode61</code> + <code>trigram</code>) and RapidFuzz hybrid deduplication. Export clean, self-contained <strong>HTML</strong>, <strong>Markdown</strong>, or <strong>CSV</strong> reports in one click.</p>
+
+        <h2>Optional Local AI Triage</h2>
+        <p>Toggle between <strong>Live Search</strong> and <strong>Live Search + AI</strong> on the fly, pointing at any local OpenAI-compatible server without sending your story ideas to a corporate cloud:</p>
+        <ul>
+          <li><strong>GHostTHC:</strong> <code>http://127.0.0.1:5555/v1</code> (default)</li>
+          <li><strong>llama.cpp:</strong> <code>http://127.0.0.1:8080/v1</code></li>
+          <li><strong>LM Studio:</strong> <code>http://127.0.0.1:1234/v1</code></li>
+          <li><strong>Ollama:</strong> <code>http://127.0.0.1:11434/v1</code></li>
+        </ul>
+
+        <h2>CLI &amp; Checksums</h2>
+        <pre><code>pip install -e ".[gui]"
+ghostlsd-gui
+# or run straight from the terminal
+ghostlsd snipe "your topic" --no-llm</code></pre>
+        <pre><code>ecbb3214830aee49b8f5285fd57de1348adfefec0135408633eb08408881fcb3  GHostLSD.exe
+787e6f06eb7bf1bbd9c5734ab083159d953f2e67d7549420f0bf2b4485d5fb0f  GHostLSD-v1.0.0-win64.zip</code></pre>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>GHost Lab <span class="accent">/</span> GHostLSD v1.0.0</span>
+      <div>
+        <a href="index.html">All Apps</a>
+        <a href="ghostpcp.html">GHostPCP</a>
+        <a href="ghostthc.html">GHostTHC</a>
+        <a href="ghostreel.html">GHostREEL</a>
+        <a href="https://wildemindpress.com/">Wilde Mind Press</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

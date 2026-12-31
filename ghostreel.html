@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="GHostREEL v0.1.0 (GPU Hosted Rendering Engine for Everything Local): portable zero-dependency Windows 11 local AI image and video studio with automatic VRAM fitting.">
+  <title>GHostREEL v0.1.0 | GHost Lab</title>
+  <link rel="icon" href="https://wildemindpress.com/favicon_new.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=20261230-1">
+</head>
+<body class="theme-reel">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="wrap nav" aria-label="Main navigation">
+      <a class="brand" href="index.html"><span>GHost</span> Lab <span class="brand-divider">/</span> Local AI Bunker</a>
+      <div class="nav-links">
+        <a class="nav-pcp" href="ghostpcp.html">GHostPCP</a>
+        <a class="nav-thc" href="ghostthc.html">GHostTHC</a>
+        <a class="nav-lsd" href="ghostlsd.html">GHostLSD</a>
+        <a class="nav-reel" href="ghostreel.html" aria-current="page">GHostREEL</a>
+        <a href="https://wildemindpress.com/">The Press ↗</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="product-hero">
+      <div class="product-copy">
+        <p class="kicker">// 04 &middot; GPU Hosted Rendering Engine for Everything Local</p>
+        <h1>GHost<span>REEL</span></h1>
+        <p class="lede">Portable, zero-dependency Windows 11 AI image and video studio. Skip the three-hour Python version battles, CUDA toolkit breaks, and spaghetti node graphs. Unzip, download a model inside the app, and render 100% offline with zero cloud filters.</p>
+        <div class="meta-strip">
+          <span class="meta-chip">v0.1.0 Portable</span>
+          <span class="meta-chip">Windows 11 x64</span>
+          <span class="meta-chip">MIT License</span>
+          <span class="meta-chip">Vulkan stable-diffusion.cpp</span>
+        </div>
+        <div class="button-row">
+          <a class="button" href="https://github.com/realkellyspear/GHostREEL/releases/download/v0.1.0/GHostREEL-v0.1.0-win64-portable.zip" target="_blank" rel="noopener noreferrer">Download v0.1.0 Portable ↗</a>
+          <a class="button button-outline" href="https://github.com/realkellyspear/GHostREEL" target="_blank" rel="noopener noreferrer">View GitHub Repo ↗</a>
+          <a class="button button-outline" href="https://github.com/realkellyspear/GHostREEL/releases/tag/v0.1.0" target="_blank" rel="noopener noreferrer">Release Notes ↗</a>
+        </div>
+      </div>
+      <div class="product-art-frame">
+        <img class="product-art" src="https://raw.githubusercontent.com/realkellyspear/GHostREEL/main/assets/ghost_reel_black.png" alt="GHostREEL stacked logo">
+      </div>
+    </section>
+
+    <section class="docs-section" aria-label="GHostREEL overview and screenshots">
+      <p class="kicker">// studio views</p>
+      <h2>Screenshots</h2>
+      <div class="gallery-grid">
+        <figure>
+          <img src="https://raw.githubusercontent.com/realkellyspear/GHostREEL/main/assets/ghostreel_ss1.png" alt="GHostREEL Studio view" loading="lazy">
+        </figure>
+        <figure>
+          <img src="https://raw.githubusercontent.com/realkellyspear/GHostREEL/main/assets/ghostreel_ss2.png" alt="GHostREEL generation settings" loading="lazy">
+        </figure>
+        <figure>
+          <img src="https://raw.githubusercontent.com/realkellyspear/GHostREEL/main/assets/ghostreel_ss3.jpg" alt="GHostREEL Gallery view" loading="lazy">
+        </figure>
+        <figure>
+          <img src="https://raw.githubusercontent.com/realkellyspear/GHostREEL/main/assets/ghostreel_ss4.png" alt="GHostREEL Models tab" loading="lazy">
+        </figure>
+      </div>
+
+      <article class="readme">
+        <h2>Zero-Setup Local Rendering Engine</h2>
+        <p>Everything ships inside one portable Windows folder: native Edge WebView2 shell talking to a loopback FastAPI server on <code>127.0.0.1</code>, pinned Vulkan <code>sd-server</code> (<code>stable-diffusion.cpp</code>), and an LGPL-clean <code>ffmpeg</code> build already staged.</p>
+
+        <h2>Automatic 7-Rung VRAM Fit Estimator</h2>
+        <p>Before any model loads, the 3-phase <strong>CHECK FIT</strong> estimator measures your real GPU VRAM and system RAM, then picks the safest spot on a 7-rung out-of-memory fallback ladder (<code>R0</code> full GPU through <code>R4</code> tight fallback) so heavy models adapt to your hardware instead of crashing Windows.</p>
+
+        <h2>Built-In Image &amp; Video Catalog</h2>
+        <p>One-click resumable downloads inside the <strong>Models</strong> tab with full SHA-256 verification and automatic shared-encoder deduplication:</p>
+        <ul>
+          <li><strong>Z-Image-Turbo</strong> (<code>INT8</code> and <code>Q4_K_M</code>) — fast local image generation</li>
+          <li><strong>Wan 2.2 TI2V-5B</strong> (<code>FP16</code> and <code>Q4_K_M</code>, tuned 25-step default) — local text-to-video and image-to-video</li>
+          <li><strong>Wan 2.2 A14B MoE</strong> (<code>Q4_K_M</code> paired with 4-step LoRA)</li>
+          <li><strong>Qwen-Image-2.1 Turbo</strong> &amp; <strong>Qwen-Image-2512</strong></li>
+        </ul>
+
+        <h2>Built for Real Workflows</h2>
+        <p>Includes reference image input, live video clip duration readout (<code>@ 24fps</code>), clickable seed reproduction, customizable Output Folder with Explorer integration, built-in Gallery, Dark/Light mode, one-click <strong>Release VRAM</strong>, and an in-app <code>?</code> Quick Guide explaining Steps, CFG, Frames, Seeds, and Rungs in plain English.</p>
+
+        <hr>
+
+        <h2>Windows x64 Quick Start &amp; Checksum</h2>
+        <p>Download <code>GHostREEL-v0.1.0-win64-portable.zip</code> (141.8 MB), extract anywhere outside <code>Program Files</code>, launch <code>GHostReel.exe</code>, pull a bundle in <strong>Models</strong>, and hit <strong>Generate</strong>.</p>
+        <pre><code>SHA-256: 42532aa2967d2d5ae82482ea5e2c52127272360c4012508ef72049857ec07d81</code></pre>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>GHost Lab <span class="accent">/</span> GHostREEL v0.1.0</span>
+      <div>
+        <a href="index.html">All Apps</a>
+        <a href="ghostpcp.html">GHostPCP</a>
+        <a href="ghostthc.html">GHostTHC</a>
+        <a href="ghostlsd.html">GHostLSD</a>
+        <a href="https://wildemindpress.com/">Wilde Mind Press</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
