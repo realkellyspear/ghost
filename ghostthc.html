@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="GHostTHC v1.2.0 (GPU Hosted Terminal Hardware Console): streamlined local GGUF model loader, hardware VRAM fit checks, KV cache compression, offline voice, and OpenAI/Anthropic local API.">
+  <title>GHostTHC v1.2.0 | GHost Lab</title>
+  <link rel="icon" href="https://wildemindpress.com/favicon_new.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=20261230-1">
+</head>
+<body class="theme-thc">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="wrap nav" aria-label="Main navigation">
+      <a class="brand" href="index.html"><span>GHost</span> Lab <span class="brand-divider">/</span> Local AI Bunker</a>
+      <div class="nav-links">
+        <a class="nav-pcp" href="ghostpcp.html">GHostPCP</a>
+        <a class="nav-thc" href="ghostthc.html" aria-current="page">GHostTHC</a>
+        <a class="nav-lsd" href="ghostlsd.html">GHostLSD</a>
+        <a class="nav-reel" href="ghostreel.html">GHostREEL</a>
+        <a href="https://wildemindpress.com/">The Press ↗</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="product-hero">
+      <div class="product-copy">
+        <p class="kicker">// 02 &middot; GPU Hosted Terminal Hardware Console</p>
+        <h1>GHost<span>THC</span></h1>
+        <p class="lede">Streamlined, fully local GGUF model loader and desktop chat console for Windows. Drop in a model, check exactly how it fits your GPU, mount it, and chat. Strictly stateless, loopback-only, zero telemetry.</p>
+        <div class="meta-strip">
+          <span class="meta-chip">v1.2.0 Latest</span>
+          <span class="meta-chip">Windows x64 Portable</span>
+          <span class="meta-chip">GPL-3.0</span>
+          <span class="meta-chip">OpenAI + Anthropic Local API</span>
+        </div>
+        <div class="button-row">
+          <a class="button" href="https://github.com/realkellyspear/GHostTHC/releases/download/v1.2.0/GHostTHC-v1.2.0-win64.zip" target="_blank" rel="noopener noreferrer">Download v1.2.0 (Windows) ↗</a>
+          <a class="button button-outline" href="https://github.com/realkellyspear/GHostTHC" target="_blank" rel="noopener noreferrer">View GitHub Repo ↗</a>
+          <a class="button button-outline" href="https://github.com/realkellyspear/GHostTHC/releases/tag/v1.2.0" target="_blank" rel="noopener noreferrer">Release Notes ↗</a>
+        </div>
+      </div>
+      <div class="product-art-frame">
+        <img class="product-art" src="https://raw.githubusercontent.com/realkellyspear/GHostTHC/main/assets/ghostthc_stacked_preview.png" alt="GHostTHC stacked logo">
+      </div>
+    </section>
+
+    <section class="docs-section" aria-label="GHostTHC overview and screenshots">
+      <p class="kicker">// console views</p>
+      <h2>Screenshots</h2>
+      <div class="gallery-grid">
+        <figure>
+          <img src="https://raw.githubusercontent.com/realkellyspear/GHostTHC/main/assets/terminal-chat.png" alt="GHostTHC chat console" loading="lazy">
+        </figure>
+        <figure>
+          <img src="https://raw.githubusercontent.com/realkellyspear/GHostTHC/main/assets/chat_config.png" alt="GHostTHC model and hardware config" loading="lazy">
+        </figure>
+        <figure>
+          <img src="https://raw.githubusercontent.com/realkellyspear/GHostTHC/main/assets/terminal-settings.png" alt="GHostTHC settings panel" loading="lazy">
+        </figure>
+        <figure>
+          <img src="https://raw.githubusercontent.com/realkellyspear/GHostTHC/main/assets/terminal-pdf-chat.png" alt="GHostTHC document chat" loading="lazy">
+        </figure>
+      </div>
+
+      <article class="readme">
+        <h2>Stop Duplicating 10 GB Model Files</h2>
+        <p>GHostTHC reads and writes <code>%USERPROFILE%\.ghost\suite_paths.json</code> alongside local <code>./ghost_models</code> and <code>GHOST_MODELS_DIR</code>. Share <code>.gguf</code> and vision <code>mmproj</code> files across GHostPCP, LM Studio caches, and secondary drives with zero duplicate copies. Multi-part split GGUFs group automatically.</p>
+
+        <h2>Built-In Hugging Face Search &amp; Downloads</h2>
+        <p>Search Hugging Face GGUF repos directly inside <code>[ CONFIG ]</code> by keyword, size, quantization, or <code>owner/repo</code>. Downloads support HTTP Range resume, automatic split GGUFs, optional vision pairing, and GGUF header validation with zero background network calls on startup.</p>
+
+        <h2>Squeeze More Out of Consumer GPUs</h2>
+        <ul>
+          <li><strong>KV Cache Compression:</strong> Independent Key (<code>type_k</code>) and Value (<code>type_v</code>) precision (<code>auto</code>, <code>F16</code>, <code>Q8_0</code>, <code>Q5_1</code>, <code>Q4_0</code>) plus optional CPU KV offload (<code>offload_kqv=False</code>).</li>
+          <li><strong>Live CHECK FIT &amp; OOM Recovery:</strong> Calculates exact VRAM fit before mounting and steps down KV precision, Flash Attention, or GPU layers progressively instead of crashing on tight cards.</li>
+          <li><strong>Native Creative Samplers:</strong> Full <code>llama.cpp</code> DRY anti-loop penalties, XTC, Mirostat v1/v2, and normalized reasoning tags (<code>&lt;think&gt;</code>, <code>&lt;thought&gt;</code>, OpenAI Harmony) so hidden chain-of-thought never leaks into audio.</li>
+        </ul>
+
+        <h2>Two-Way Offline Voice &amp; Local API</h2>
+        <p>Bundled CPU-only <code>Whisper-Base.en</code> int8 ONNX speech-to-text pairs with offline Piper read-aloud voices at 0 GB VRAM cost. Exposes both OpenAI <code>POST /v1/chat/completions</code> and Anthropic <code>POST /v1/messages</code> strictly on <code>127.0.0.1</code> (default port <code>5555</code>) so tools like GHostLSD can plug straight into your loaded model.</p>
+
+        <hr>
+
+        <h2>Windows x64 Quick Start &amp; Checksum</h2>
+        <p>Extract <code>GHostTHC-v1.2.0-win64.zip</code> (999.84 MB), drop a <code>.gguf</code> into <code>ghost_models/</code> or link an existing folder in <code>[ CONFIG ]</code>, run <code>GHostTHC.exe</code>, hit <strong>CHECK FIT</strong>, and click <strong>MOUNT</strong>.</p>
+        <pre><code>SHA-256: 82937FDE6FA862856BB8FE34101B39C5556ED10C3B88C64CC6A01F3C1F67064B</code></pre>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>GHost Lab <span class="accent">/</span> GHostTHC v1.2.0</span>
+      <div>
+        <a href="index.html">All Apps</a>
+        <a href="ghostpcp.html">GHostPCP</a>
+        <a href="ghostlsd.html">GHostLSD</a>
+        <a href="ghostreel.html">GHostREEL</a>
+        <a href="https://wildemindpress.com/">Wilde Mind Press</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

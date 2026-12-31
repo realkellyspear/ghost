@@ -1,19 +1,26 @@
-# GHoSt website
+# GHost Lab Website
 
-The static website for [ghost.wildemindpress.com](https://ghost.wildemindpress.com/).
-`index.html` is the welcome page, and `terminal.html`, `ghostpcp.html`, and
-`ghosted.html` cover the three tools in the GHoSt suite (**GHoSt Terminal**,
-**GHostPCP**, and **Get GHoSTeD** at [ghosted.wildemindpress.com](https://ghosted.wildemindpress.com/)).
-GitHub Pages publishes the root of the `main` branch.
+The static website for [ghost.wildemindpress.com](https://ghost.wildemindpress.com) — the **GHost Lab** (Local AI Bunker) by Wilde Mind Press.
 
-The product pages include release highlights and snapshots of the respective
-project READMEs. When a project README or release changes, update the relevant
-highlights, README snapshot, version label, and download and release-note links.
-Repository links on the pages always point to the current source.
+## Pages
 
-## Artwork
+- `index.html`: The GHost Lab landing page with square launch cards for all four local-first Windows apps.
+- `ghostpcp.html`: **GHostPCP** (`v2.0.0`) — GPU Hosted Pure Concentrated Personality, local persona foundry, RAG memory, Pocket TTS voice cloning, and swappable LoRA GGUF brain cartridges (absorbs Get GHOSTED).
+- `ghostthc.html`: **GHostTHC** (`v1.2.0`) — GPU Hosted Terminal Hardware Console, local GGUF model loader, VRAM fit checks, KV cache compression, two-way offline voice, and OpenAI/Anthropic local API.
+- `ghostlsd.html`: **GHostLSD** (`v1.0.0`) — GPU Hosted Live SEO Discovery, zero-API local search intent radar backed by SQLite FTS5 and optional local AI triage.
+- `ghostreel.html`: **GHostREEL** (`v0.1.0`) — GPU Hosted Rendering Engine for Everything Local, portable Vulkan image and video studio powered by `stable-diffusion.cpp`.
+- `terminal.html`: Legacy redirect to `ghostthc.html`.
+- `ghosted.html`: Legacy redirect to `ghostpcp.html#foundry`.
 
-The welcome page uses the wide suite banner on larger screens and the square
-suite artwork on smaller screens. The three product logos (`ghostterm_vertical.png`,
-`ghostpcp_vertical.png`, and `ghosted_vertical.png`) appear on their respective
-cards and pages. Images are stored in `assets/` and displayed without cropping.
+GitHub Pages publishes from the root of the `main` branch.
+
+## Artwork & Theme
+
+The site uses a pitch-black neutral canvas (`#050507`) so each tool's signature accent color pops on hover and on its dedicated page:
+
+- **GHostPCP**: Violet (`#a855f7`)
+- **GHostTHC**: Cyan (`#06e6df`)
+- **GHostLSD**: Cobalt (`#3b82f6`)
+- **GHostREEL**: Crimson (`#f43f5e`)
+
+Product artwork and UI screenshots load directly from the four public GHost repositories so the site stays synced with each project's branding.
